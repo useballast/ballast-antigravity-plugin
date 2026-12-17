@@ -1,0 +1,35 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ballast",
+  "displayName": "Ballast",
+  "version": "1.0.0",
+  "description": "Manage cold email campaigns, read and reply to Unibox threads, and check domain DNS health in Ballast with confirmation before sending.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "How are my cold email campaigns performing this month?",
+    "Summarize who replied this week and label their intent",
+    "Check SPF, DKIM, DMARC, and blacklist status for my sending domain"
+  ],
+  "author": {
+    "name": "Ballast",
+    "email": "contact@ballast.to",
+    "url": "https://ballast.to"
+  },
+  "homepage": "https://ballast.to/docs/mcp",
+  "repository": "https://github.com/useballast/ballast-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ballast",
+    "cold-email",
+    "email-outreach",
+    "deliverability",
+    "outbound",
+    "unibox",
+    "dns",
+    "spf",
+    "dkim",
+    "dmarc",
+    "sales",
+    "mcp"
+  ]
+}
